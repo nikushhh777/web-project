@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevConnect | Find Your First Tech Role</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar" id="myNavbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Dev<span>Connect</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#team">Hiring Managers</a> 
+                <a href="#features">Features</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="burger" id="burgerBtn">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </header>
+    <section id="home" class="hero-section">
+        <h1>Bridge the Gap Between <br><span>Learning & Hiring</span></h1>
+        <p>We solve the junior developer crisis by connecting fresh talent directly with real-world tech managers.</p>
+        <a href="#team" class="btn">Explore Mentors</a>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>Our Mission</h2>
+        <p>Traditional job boards require 3+ years of experience for "entry-level" jobs. DevConnect fixes this by sourcing active hiring managers who explicitly want to train and mentor beginners.</p>
+    </section>
+
+    <section id="team" class="team-section">
+        <h2>Active Mentors & Hiring Managers</h2>
+        <p class="subtitle">Loaded live from an external database using Fetch API</p>
+        
+        <div class="user-grid" id="userContainer">
+            <p>Loading active managers...</p>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feat-card">
+                <h3>Verified Profiles</h3>
+                <p>Every account is manually checked to prevent spam.</p>
+            </div>
+            <div class="feat-card">
+                <h3>No Experience Needed</h3>
+                <p>All listings are 100% focused on junior talent.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Get in Touch</h2>
+        <form id="contactForm">
+            <input type="text" id="nameInput" placeholder="Your Name" required>
+            <input type="email" id="emailInput" placeholder="Your Email" required>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 DevConnect Platform. All rights reserved.</p>
+    </footer>
+
+    <div class="cookie-banner" id="cookieNotice">
+        <p>This website uses cookies to ensure you get the best experience on our platform.</p>
+        <button id="acceptCookies">Accept</button>
+    </div>
+
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
